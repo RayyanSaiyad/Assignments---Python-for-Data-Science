@@ -1,0 +1,2 @@
+I installed the jupyter notebook in VS code and that's why i didn't install the anaconda navigator! 
+The tasks releted to jupyter notebook is performed in vs code in insta_intro.ipynb file.
